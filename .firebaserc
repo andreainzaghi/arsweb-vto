@@ -1,0 +1,33 @@
+{
+  "projects": {
+    "default": "arshadesstaging"
+  },
+  "targets": {
+    "arshadesstaging": {
+      "hosting": {
+        "ars-safilo-staging": [
+          "ars-safilo-staging"
+        ],
+        "ars-arshades-staging": [
+          "ars-arshades-staging"
+        ],
+        "ars-boss-staging": [
+          "ars-boss-staging"
+        ],
+        "ars-hugo-staging": [
+          "ars-hugo-staging"
+        ],
+        "ars-youandsafilo-staging": [
+          "ars-youandsafilo-staging"
+        ],
+        "ars-smith-staging": [
+          "ars-smith-staging"
+        ],
+        "ars-carreraus-staging": [
+          "ars-carreraus-staging"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

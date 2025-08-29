@@ -1,0 +1,145 @@
+{
+    "hosting": [
+      {
+        "target": "ars-safilo-staging",
+        "public": "./dist/safilo",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-carreraus-staging",
+        "public": "./dist/carreraus",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-arshades-staging",
+        "public": "./dist/arshades",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-boss-staging",
+        "public": "./dist/boss",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-hugo-staging",
+        "public": "./dist/hugo",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-youandsafilo-staging",
+        "public": "./dist/youandsafilo",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "headers": [
+          {
+            "source": "/apple-app-site-association",
+            "headers": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ]
+          },
+          {
+            "source": "**",
+            "headers": [
+              {
+                "key": "Content-Security-Policy",
+                "value": "frame-ancestors 'self' https://www.ecommerce-saf-b2b-yands-test.com https://safilo--sprdev36.sandbox.my.site.com https://*.sandbox.my.site.com https://www.youandsafilo.com https://integration.arshades.it http://localhost:3000/"
+              },
+              {
+                "key": "Access-Control-Allow-Origin",
+                "value": "*"
+              },
+              {
+                "key": "Cache-Control",
+                "value": "no-cache, no-store, must-revalidate"
+              },
+              {
+                "key": "Pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "Expires",
+                "value": "0"
+              }
+            ]
+          }
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      },
+      {
+        "target": "ars-smith-staging",
+        "public": "./dist/smith",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ],
+        "rewrites": [
+          {
+            "source": "**",
+            "destination": "/index.html"
+          }
+        ]
+      }
+    ]
+  }

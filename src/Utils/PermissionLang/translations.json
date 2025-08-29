@@ -1,0 +1,52 @@
+{
+    "en": {
+      "normalizedLanguage": "Normalized Language:",
+      "immersiveExperienceTitle": "Enable Immersive Experience",
+      "immersiveExperienceDescription": "To start the immersive mode, access to the device's orientation sensors is required.",
+      "permissionDeniedError": "Permission denied. Check your device settings.",
+      "enableButton": "Enable",
+      "requestingButton": "Requesting...",
+      "cancelButton": "Cancel",
+      "iosNote": "Note: On iOS, ensure \"Motion & Orientation Access\" is enabled in Safari settings."
+    },
+    "it": {
+      "normalizedLanguage": "Lingua Normalizzata:",
+      "immersiveExperienceTitle": "Abilita Esperienza Immersiva",
+      "immersiveExperienceDescription": "Per avviare la modalità immersiva, è necessario accedere ai sensori di orientamento del dispositivo.",
+      "permissionDeniedError": "Permesso negato. Controlla le impostazioni del dispositivo.",
+      "enableButton": "Abilita",
+      "requestingButton": "Richiesta in corso...",
+      "cancelButton": "Annulla",
+      "iosNote": "Nota: Su iOS, assicurati che \"Motion & Orientation Access\" sia abilitato nelle impostazioni di Safari."
+    },
+    "es": {
+      "normalizedLanguage": "Idioma Normalizado:",
+      "immersiveExperienceTitle": "Habilitar Experiencia Inmersiva",
+      "immersiveExperienceDescription": "Para iniciar el modo inmersivo, se requiere acceso a los sensores de orientación del dispositivo.",
+      "permissionDeniedError": "Permiso denegado. Comprueba la configuración de tu dispositivo.",
+      "enableButton": "Habilitar",
+      "requestingButton": "Solicitando...",
+      "cancelButton": "Cancelar",
+      "iosNote": "Nota: En iOS, asegúrate de que \"Acceso a Movimiento y Orientación\" esté habilitado en la configuración de Safari."
+    },
+    "de": {
+      "normalizedLanguage": "Normalisierte Sprache:",
+      "immersiveExperienceTitle": "Immersives Erlebnis Aktivieren",
+      "immersiveExperienceDescription": "Um den immersiven Modus zu starten, ist der Zugriff auf die Orientierungssensoren des Geräts erforderlich.",
+      "permissionDeniedError": "Berechtigung verweigert. Überprüfen Sie Ihre Geräteeinstellungen.",
+      "enableButton": "Aktivieren",
+      "requestingButton": "Anfordern...",
+      "cancelButton": "Abbrechen",
+      "iosNote": "Hinweis: Stellen Sie unter iOS sicher, dass \"Bewegungs- und Orientierungszugriff\" in den Safari-Einstellungen aktiviert ist."
+    },
+    "fr": {
+      "normalizedLanguage": "Langue Normalisée:",
+      "immersiveExperienceTitle": "Activer l'Expérience Immersive",
+      "immersiveExperienceDescription": "Pour démarrer le mode immersif, l'accès aux capteurs d'orientation de l'appareil est requis.",
+      "permissionDeniedError": "Autorisation refusée. Vérifiez les paramètres de votre appareil.",
+      "enableButton": "Activer",
+      "requestingButton": "Demande en cours...",
+      "cancelButton": "Annuler",
+      "iosNote": "Remarque : Sur iOS, assurez-vous que \"Accès aux mouvements et à l'orientation\" est activé dans les réglages de Safari."
+    }
+  }

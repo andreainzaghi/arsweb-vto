@@ -1,0 +1,46 @@
+/* CSS for Badge */
+.badge {
+  color: white;
+  border-radius: 5px;
+  /* Arrotonda leggermente i bordi */
+  background-color: rgba(0, 0, 0, 0.1);
+  /* Sfondo con una leggera trasparenza */
+  padding: 4px 8px;
+  /* Aggiungi un po' di spazio intorno al contenuto */
+  position: absolute;
+  left: 10%;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.badge-icon {
+  height: 18px;
+  width: 18px;
+  padding-top: 2px;
+}
+
+.badge {
+  color: white;
+  border-radius: 5px;
+  /* Arrotonda leggermente i bordi */
+  background-color: rgba(0, 0, 0, 0.1);
+  /* Sfondo con una leggera trasparenza */
+  padding: 4px 8px;
+  /* Aggiungi un po' di spazio intorno al contenuto */
+  position: absolute;
+  left: 10%;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.badge-icon {
+  height: 18px;
+  width: 18px;
+  padding-top: 2px;
+}
+
+.badge-underline {
+  position: relative;
+  font-weight: 700;
+}
+

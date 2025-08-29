@@ -1,0 +1,29 @@
+/* CSS for Accordion */
+.accordion-close {
+    width: 90%;
+  }
+
+.flex {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.left-accordion-policy {
+  margin-left: 20px;
+}
+
+.title_policy_accordion {
+    line-height: 40px;
+  }
+
+.right-accordion-policy {
+  margin-right: 20px;
+}
+
+.read-policy {
+    line-height: 40px;
+  }
+

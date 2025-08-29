@@ -1,0 +1,32 @@
+/* CSS for ListDotsClasses */
+.color-dots {
+  display: flex;
+  position: absolute;
+  right: 10%;
+  gap: 2px;
+}
+
+.color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.more-colors {
+  font-size: 10px;
+  line-height: 13px;
+  padding: 0px;
+  margin-top: 0px;
+  align-items: center;
+  margin-left: 4px;
+  font-size: 20px;
+  color: #000;
+  font-weight: bold;
+  background-color: black;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  color: white;
+  justify-content: center;
+}
+

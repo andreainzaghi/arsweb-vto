@@ -1,0 +1,40 @@
+/* CSS for SliderComponent */
+.slider-sub-container {
+    width: auto;
+    height: 44svh;
+    position: absolute;
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    right: 25px;
+    top: 15svh;
+  }
+
+.reset-menu-container {
+    width: 15%;
+    position: relative;
+    top: -16px;
+    text-align: left;
+    color: white;
+    text-decoration: underline;
+    font-size: 18px;
+    margin-left: 45px;
+    align-self: flex-start;
+  }
+
+.slider-menu-container {
+  width: auto;
+  /* Imposta la larghezza automatica */
+  height: 100%;
+  /* Imposta l'altezza per occupare lo spazio verticale */
+  display: flex;
+  flex-direction: column;
+  /* Cambia la direzione del flex in colonna per layout verticale */
+  justify-content: space-between;
+  /* Mantieni gli elementi distanziati */
+  align-items: center;
+  margin-top: 55px;
+  /* Allinea lo slider al centro orizzontalmente */
+}
+

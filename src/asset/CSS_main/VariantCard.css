@@ -1,0 +1,31 @@
+/* CSS for VariantCard */
+.variant_card {
+    margin-left: 25px;
+  }
+
+.variant-image-selected {
+    width: 110px;
+    /* margin-top: 25px; */
+  }
+
+.variant-image {
+    width: 90px;
+    /* margin-top: 20px; */
+  }
+
+.model-name {
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 5px;
+  margin-top: 2px;
+  letter-spacing: 0.7px;
+ 
+}
+
+.selected-indicator {
+  width: 30px;
+  height: 2px;
+  background-color: #000 !important;
+  margin: 0 auto;
+}
+

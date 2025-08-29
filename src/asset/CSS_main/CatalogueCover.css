@@ -1,0 +1,40 @@
+/* CSS for CatalogueCover */
+.catalogue_header {
+    width: calc(100% - 30px);
+  }
+
+.catalogue_header_cover {
+    width: calc(100% - 20px);
+  }
+
+.backgroundContain {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+}
+
+.logo_brand_cover {
+    width: 100%;
+    height: 100%;
+    justify-content: flex-start;
+  }
+
+.catalogue_logo_image {
+    /* width: 30%; */
+  }
+
+.catalogue_image {
+  width: 100px;
+  /* box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.09); */
+  border-radius: 0 0 0 0px;
+  margin-left: 20px
+}
+
+.catalogue-info-container {
+    width: 70%;
+    text-align: center;
+  }
+
+.catalogue_name {
+    padding-left: 0px;
+  }
+

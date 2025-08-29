@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.js": "/static/js/main.9e47a9ec.js",
+    "main.css": "/static/css/main.7870eaf4.css",
+    "static/js/787.02523618.chunk.js": "/static/js/787.02523618.chunk.js",
+    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/icon.svg": "/static/media/icon.a620f7c3cecc76245e7f9cb093a287e9.svg",
+    "index.html": "/index.html",
+    "static/media/arshades-share.svg": "/static/media/arshades-share.c882a7d4583d1efda49376ca344cbd65.svg",
+    "main.7870eaf4.css.map": "/static/css/main.7870eaf4.css.map"
+  },
+  "entrypoints": [
+    "static/js/main.9e47a9ec.js",
+    "static/css/main.7870eaf4.css"
+  ]
+}

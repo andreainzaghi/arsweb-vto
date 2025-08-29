@@ -1,0 +1,11 @@
+/* CSS for SaveFrameButton */
+.take-photo {
+    bottom: 35vh;
+  }
+
+.icon-take-photo {
+  width: 25px;
+  height: 25px;
+  color: var(--primary-color);
+}
+
